@@ -151,6 +151,8 @@ If you're a customer, partner, or hiring manager who wants a deeper walk-through
 
 - LinkedIn — [Sujal Meena](https://linkedin.com/in/sujalmeena7)
 - Site — [lexguard.co.in](https://lexguard.co.in)
+- Email — [sujalmeena@lexguard.co.in](mailto:sujalmeena@lexguard.co.in)
+
 
 I'm happy to share the private repository under NDA for serious diligence.
 
